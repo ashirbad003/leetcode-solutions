@@ -162,6 +162,7 @@ Solve Problem
 | [0096-unique-binary-search-trees](https://github.com/ashirbad003/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/ashirbad003/leetcode-solutions/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ashirbad003/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/ashirbad003/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/ashirbad003/leetcode-solutions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/ashirbad003/leetcode-solutions/tree/master/0486-predict-the-winner) |
@@ -1239,4 +1240,8 @@ Solve Problem
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ashirbad003/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ashirbad003/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
