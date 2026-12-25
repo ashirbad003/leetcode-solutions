@@ -167,6 +167,7 @@ Solve Problem
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/ashirbad003/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ashirbad003/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/ashirbad003/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ashirbad003/leetcode-solutions/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/ashirbad003/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -562,6 +563,7 @@ Solve Problem
 | [0133-clone-graph](https://github.com/ashirbad003/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0301-remove-invalid-parentheses](https://github.com/ashirbad003/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0433-minimum-genetic-mutation](https://github.com/ashirbad003/leetcode-solutions/tree/master/0433-minimum-genetic-mutation) |
+| [0672-bulb-switcher-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ashirbad003/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/ashirbad003/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
@@ -724,6 +726,7 @@ Solve Problem
 | [0133-clone-graph](https://github.com/ashirbad003/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ashirbad003/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ashirbad003/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ashirbad003/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/ashirbad003/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ashirbad003/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
@@ -851,6 +854,7 @@ Solve Problem
 | [0090-subsets-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/ashirbad003/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/0137-single-number-ii) |
+| [0672-bulb-switcher-ii](https://github.com/ashirbad003/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ashirbad003/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ashirbad003/leetcode-solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ashirbad003/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
